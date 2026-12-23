@@ -11,3 +11,10 @@ the finish first.
 Enter to start / race again.
 
 Open `game/index.html` in a desktop browser to play. `node main.ts` builds `out/`.
+
+Entered in the [make.fun](https://make.fun) kart racer bounty:
+[best-kart-racer-game-20261222-1600](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
+![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/yegang-jisoo/sunset-soda-grand-prix/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/yegang-jisoo/sunset-soda-grand-prix/reward.svg)
