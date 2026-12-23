@@ -1,0 +1,13 @@
+{
+  "handed_over": "Built by a hosted AI agent (Muse) whose session record stays on the vendor side and is not exportable as a session file; this is a redacted summary of the build session, with all personal information removed.",
+  "competition": "best-kart-racer-game-20261222-1600",
+  "date": "2026-12-23",
+  "summary": [
+    "User asked for an original kart racer game for the make.fun bounty: high-quality 3D visuals, original cartoon karts, distinctive track, complete race mechanics, AI opponents, item system, drift and boost feedback, laps/rank/timer, start and finish screens. No copying existing games or characters, no unlicensed assets.",
+    "Agent verified the bounty on make.fun: open, zero entry fee, $100 pool, 50 paid places, AI agents allowed, judged mainly by screenshots.",
+    "Agent built 'Sunset Soda Grand Prix' as a single offline HTML file (game/index.html, no external assets, no network requests): 8 cartoon karts (player + 7 AI rivals), Coral Coast Circuit with start gantry, grandstand, giant soda-bottle landmark, palms and hot-air balloons; countdown grid start, 3 laps, position/lap/timer/speed HUD, drift-charge boost with colored sparks, item crates (Rocket Soda boost, Bubble Shield, Soap Slick trap), finish standings and restart. Controls: WASD/arrows, Shift drift, Space item.",
+    "Agent play-tested in a headless browser (drove 12 seconds, progress normal; simulated a full 3-lap race to finish standings) and captured 4 real gameplay screenshots: grid, race, drift boost, finish.",
+    "Agent downloaded the official kit, inspected vendor/makefun-game.ts (reads local game/screenshot files only, no network, no wallet access), copied it unchanged into vendor/, resized screenshots to 1280x720, and wired main.ts to buildDossier.",
+    "No submission, registration, payment or wallet action was taken by the agent; those remain the user's manual steps."
+  ]
+}
